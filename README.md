@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Katiso Matsubukanye 👋
 
-<!--
-**katisomat2003-eng/katisomat2003-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am an Informatics student currently seeking WIL and internship opportunities. I am passionate about software development and continuously improving my programming and problem-solving skills.
 
-Here are some ideas to get you started:
+## Currently Learning
+- Python
+- Java
+- Database Management Systems
+- System Analysis
+- Cloud Computing (AWS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Java
+- SQL
+- System Analysis
+- DFD drawing
+
+## Current Goals
+- Build Python projects
+- Develop a strong GitHub portfolio
+- Earn cloud certifications
+- Secure a WIL placement or internship
+
+## Projects
+Projects coming soon...
+
+## Contact
+- LinkedIn: Coming Soon
+- Email: Your professional email here
